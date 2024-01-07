@@ -30,23 +30,17 @@ CLion : utilisé principalement par Enzo et Arno.
 
 3.0 Réalisation du projet :
 
-3.1 Déroulement du projet :
+> * ### Déroulement du projet :
 Pour la réalisation du projet nous avons procédé en plusieurs étapes (5 plus précisément), voici les 5 différentes étapes qui nous ont permis de mener à bien ce projet :
 L’initialisation : Le départ du projet, la spécialisation de l’application ainsi que l’interprétation de la maquette fonctionnelle ainsi que du schéma fonctionnel.
+> 1.La conception : La définitions des tâches, l’interprétation du schéma technique ainsi que définition des différents pseudo code à effectuer. 
+> 2.L’Exécution : Exécution des différents pseudo code à effectuer ainsi que les différentes documentations.
+> 3.Les tests : Test de l’application afin de déterminer si elle fonctionne permettant ainsi le débogage derrière.
+> 4.La livraison : Remise en main propre du produit au client validation du produit avec ce dernier.  
 
-La conception : La définitions des tâches, l’interprétation du schéma technique ainsi que définition des différents pseudo code à effectuer. 
-
-L’Exécution : Exécution des différents pseudo code à effectuer ainsi que les différentes documentations.
-
-Les tests : Test de l’application afin de déterminer si elle fonctionne permettant ainsi le débogage derrière.
-
-La livraison : Remise en main propre du produit au client validation du produit avec ce dernier.  
-
-3.2 Répartition des tâches :
-
+> * ### Répartition des tâches :
 La répartition des taches s’est faite via un tableau, en voici un extrait du planning du suivit de tache :
 
-3.3 Difficultés rencontrés :
-
+> * ### Difficultés rencontrés :
 L’équipe a rencontré pas mal de difficultés dont elle a su les surmontées. La plus grosse difficulté était celle de se répartir les tâches correctement. Nous avons ensuite rencontré une difficulté aux niveaux des calculs, où l’équipe n’arrivait pas à se mettre d’accord et sommes resté bloqué pendant une semaine, mais Arthur Clément prit le dessus et finit par mettre toute l’équipe d’accord sur la direction à prendre sur les calculs monde d’accord.
 
