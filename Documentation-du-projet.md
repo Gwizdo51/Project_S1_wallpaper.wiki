@@ -26,7 +26,7 @@ Visual Studio Code : utilisé principalement par Orane et Arthur.
 CLion : utilisé principalement par Enzo et Arno.
 
 > * ### Les choix technique :
-Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
+>Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
 
 3.0 Réalisation du projet :
 
