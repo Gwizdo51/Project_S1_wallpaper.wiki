@@ -41,6 +41,8 @@ CLion : utilisé principalement par Enzo et Arno.
 > * ### Répartition des tâches :
 >La répartition des taches s’est faite via un tableau, en voici un extrait du planning du suivit de tache :
 
+![Extrait suivi de tache](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/db74ede7-eecd-44db-87a3-a463f0fbd698)
+
 > * ### Difficultés rencontrés :
 >L’équipe a rencontré pas mal de difficultés dont elle a su les surmontées. La plus grosse difficulté était celle de se répartir les tâches correctement. Nous avons ensuite rencontré une difficulté aux niveaux des calculs, où l’équipe n’arrivait pas à se mettre d’accord et sommes resté bloqué pendant une semaine, mais Arthur Clément prit le dessus et finit par mettre toute l’équipe d’accord sur la direction à prendre sur les calculs monde d’accord.
 
