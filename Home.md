@@ -1,9 +1,9 @@
 ## 1. Présentation :
 
-1. Concepts :
+* 1. Concepts :
 Une entreprise nous a commandé une application qui permettrait de calculer le nombre de rouleau à commander suivant le nombre de mur à tapisser afin de l’assister sur ses achats de rouleau.
 
-1. 1. Problème :
+* 1. Problème :
 Il faut prendre en compte l’aspect des murs à pans coupés, les murs avec des obstacles, les murs avec ces deux aspects. Tout cela vient complexifier la tâche, car il faut prendre en compte le fait que chaque mur possède un aspect différent et des dimensions différentes. L’application doit donc être capable de différencier tout cela ainsi que de calculer le nombre de rouleau à commander en prenant en compte toutes ces contraintes.
 
 1. 2. Les différents choix :
