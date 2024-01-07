@@ -19,7 +19,7 @@ Nous avions plusieurs choix sur notre projet, mais après réflexion nous avons 
 
 > * Les choix logiciels :
 
-Sur les choix logiciels, nous en avions utilisé 5 à notre disposition dont principalement 3 logiciels en commun :
+> * Sur les choix logiciels, nous en avions utilisé 5 à notre disposition dont principalement 3 logiciels en commun :
 GitHub : celui-ci a été choisi dès le départ afin de pouvoir partager et mettre en commun facilement nos codes, il nous a permis de facilement interpréter nos codes et de les organiser.
 Google Docs : celui-ci nous a permis de pouvoir accéder à notre cahier des charges, nos spécifications ainsi que d’autre document texte mis en commun dans un dossier partagé.
 Google Sheets : celui-ci nous a permis simplement d’accéder à notre suivit des tâches mis également en commun dans un dossier partagé.
