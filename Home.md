@@ -24,7 +24,7 @@ GitHub : celui-ci a été choisi dès le départ afin de pouvoir partager et met
 Google Docs : celui-ci nous a permis de pouvoir accéder à notre cahier des charges, nos spécifications ainsi que d’autre document texte mis en commun dans un dossier partagé.
 Google Sheets : celui-ci nous a permis simplement d’accéder à notre suivit des tâches mis également en commun dans un dossier partagé.
 
-Ainsi que les choix de logiciel suivant, cela était basé sur la maitrise et les goûts de chacun :
+> Ainsi que les choix de logiciel suivant, cela était basé sur la maitrise et les goûts de chacun :
 Visual Studio Code : utilisé principalement par Orane et Arthur.
 CLion : utilisé principalement par Enzo et Arno.
 
