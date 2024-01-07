@@ -25,8 +25,7 @@ Ainsi que les choix de logiciel suivant, cela était basé sur la maitrise et le
 Visual Studio Code : utilisé principalement par Orane et Arthur.
 CLion : utilisé principalement par Enzo et Arno.
 
-2.1 Les choix technique :
-
+> * ### Les choix technique :
 Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
 
 3.0 Réalisation du projet :
