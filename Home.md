@@ -6,7 +6,7 @@ Une entreprise nous a commandé une application qui permettrait de calculer le n
 * > Problème :
 Il faut prendre en compte l’aspect des murs à pans coupés, les murs avec des obstacles, les murs avec ces deux aspects. Tout cela vient complexifier la tâche, car il faut prendre en compte le fait que chaque mur possède un aspect différent et des dimensions différentes. L’application doit donc être capable de différencier tout cela ainsi que de calculer le nombre de rouleau à commander en prenant en compte toutes ces contraintes.
 
-1. 2. Les différents choix :
+## 2. Les différents choix :
 
 2.1 Les choix matériels :
 Nous avions plusieurs choix sur notre projet, mais après réflexion nous avons choisie de garder Windows en système d’exploitation. Ce choix se justifie par le fait que toutes les bibliothèques dont nous avions besoin fonctionne principalement sur Windows et ne sont pas forcément disponibles sur Mac Os ou sur une architecture Linux. Quand nous évoquons ces dernières, nous faisons principalement référence à la bibliothèque « widows.h » qui nous a servis tout au long du projet (indisponible sur Mac OS ou une architecture Linux) ou encore « conio.h » qui n’est disponible que sur Windows ainsi qu’une architecture Linux.
