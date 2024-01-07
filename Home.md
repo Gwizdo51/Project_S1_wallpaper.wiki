@@ -17,7 +17,7 @@ Nous avions plusieurs choix sur notre projet, mais après réflexion nous avons 
 > 3. Système d’exploitation : Windows 10 ou plus
 > 4. Stockage : 1Mo minimum
 
-2.1 Les choix logiciels :
+> * Les choix logiciels :
 
 Sur les choix logiciels, nous en avions utilisé 5 à notre disposition dont principalement 3 logiciels en commun :
 GitHub : celui-ci a été choisi dès le départ afin de pouvoir partager et mettre en commun facilement nos codes, il nous a permis de facilement interpréter nos codes et de les organiser.
