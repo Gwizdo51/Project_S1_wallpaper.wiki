@@ -6,6 +6,8 @@ Une entreprise nous a commandé une application qui permettrait de calculer le n
 * ### Problème
 Il faut prendre en compte l’aspect des murs à pans coupés, les murs avec des obstacles, les murs avec ces deux aspects. Tout cela vient complexifier la tâche, car il faut prendre en compte le fait que chaque mur possède un aspect différent et des dimensions différentes. L’application doit donc être capable de différencier tout cela ainsi que de calculer le nombre de rouleau à commander en prenant en compte toutes ces contraintes.
 
+---
+
 ## 2. Les différents choix :
 
 * ### Les choix matériels
@@ -22,6 +24,8 @@ CLion : utilisé principalement par Enzo et Arno.
 
 * ### Les choix technique
 Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
+
+---
 
 ## 3. Réalisation du projet :
 
