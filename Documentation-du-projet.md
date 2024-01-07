@@ -31,7 +31,7 @@ Le choix technique nous avait été imposé par le client lors de la commande du
 ## 3. Réalisation du projet :
 
 * ### Déroulement du projet :
->Pour la réalisation du projet nous avons procédé en plusieurs étapes (5 plus précisément), voici les 5 différentes étapes qui nous ont permis de mener à bien ce projet :
+Pour la réalisation du projet nous avons procédé en plusieurs étapes (5 plus précisément), voici les 5 différentes étapes qui nous ont permis de mener à bien ce projet :
 1. L’initialisation : Le départ du projet, la spécialisation de l’application ainsi que l’interprétation de la maquette fonctionnelle ainsi que du schéma fonctionnel.
 2. La conception : La définitions des tâches, l’interprétation du schéma technique ainsi que définition des différents pseudo code à effectuer. 
 3. L’Exécution : Exécution des différents pseudo code à effectuer ainsi que les différentes documentations.
