@@ -28,7 +28,7 @@ CLion : utilisé principalement par Enzo et Arno.
 > * ### Les choix technique :
 >Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
 
-3.0 Réalisation du projet :
+## 3. Réalisation du projet :
 
 > * ### Déroulement du projet :
 >Pour la réalisation du projet nous avons procédé en plusieurs étapes (5 plus précisément), voici les 5 différentes étapes qui nous ont permis de mener à bien ce projet :
