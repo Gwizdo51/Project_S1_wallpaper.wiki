@@ -1,0 +1,56 @@
+### ## # 1.0 Présentation :
+
+1. Concepts :
+Une entreprise nous a commandé une application qui permettrait de calculer le nombre de rouleau à commander suivant le nombre de mur à tapisser afin de l’assister sur ses achats de rouleau.
+
+1. 1. Problème :
+Il faut prendre en compte l’aspect des murs à pans coupés, les murs avec des obstacles, les murs avec ces deux aspects. Tout cela vient complexifier la tâche, car il faut prendre en compte le fait que chaque mur possède un aspect différent et des dimensions différentes. L’application doit donc être capable de différencier tout cela ainsi que de calculer le nombre de rouleau à commander en prenant en compte toutes ces contraintes.
+
+1. 2. Les différents choix :
+
+2.1 Les choix matériels :
+Nous avions plusieurs choix sur notre projet, mais après réflexion nous avons choisie de garder Windows en système d’exploitation. Ce choix se justifie par le fait que toutes les bibliothèques dont nous avions besoin fonctionne principalement sur Windows et ne sont pas forcément disponibles sur Mac Os ou sur une architecture Linux. Quand nous évoquons ces dernières, nous faisons principalement référence à la bibliothèque « widows.h » qui nous a servis tout au long du projet (indisponible sur Mac OS ou une architecture Linux) ou encore « conio.h » qui n’est disponible que sur Windows ainsi qu’une architecture Linux.
+
+Sur le plan de la configuration minimal pouvant faire tourner l’application, nous avons essayé de simplifier au plus possible afin qu’un ordinateur avec les composant suivant puisse l’exécuter : 
+Processeur : architecture x32 ou amd32 ou plus
+Ram : 4 Gb ou plus
+Système d’exploitation : Windows 10 ou plus
+Stockage : 1Mo minimum
+
+2.1 Les choix logiciels :
+
+Sur les choix logiciels, nous en avions utilisé 5 à notre disposition dont principalement 3 logiciels en commun :
+GitHub : celui-ci a été choisi dès le départ afin de pouvoir partager et mettre en commun facilement nos codes, il nous a permis de facilement interpréter nos codes et de les organiser.
+Google Docs : celui-ci nous a permis de pouvoir accéder à notre cahier des charges, nos spécifications ainsi que d’autre document texte mis en commun dans un dossier partagé.
+Google Sheets : celui-ci nous a permis simplement d’accéder à notre suivit des tâches mis également en commun dans un dossier partagé.
+
+Ainsi que les choix de logiciel suivant, cela était basé sur la maitrise et les goûts de chacun :
+Visual Studio Code : utilisé principalement par Orane et Arthur.
+CLion : utilisé principalement par Enzo et Arno.
+
+2.1 Les choix technique :
+
+Le choix technique nous avait été imposé par le client lors de la commande du produit, ça contrainte était donc de simplement faire en sorte que l’application ne soit faite uniquement en C. 
+
+3.0 Réalisation du projet :
+
+3.1 Déroulement du projet :
+Pour la réalisation du projet nous avons procédé en plusieurs étapes (5 plus précisément), voici les 5 différentes étapes qui nous ont permis de mener à bien ce projet :
+L’initialisation : Le départ du projet, la spécialisation de l’application ainsi que l’interprétation de la maquette fonctionnelle ainsi que du schéma fonctionnel.
+
+La conception : La définitions des tâches, l’interprétation du schéma technique ainsi que définition des différents pseudo code à effectuer. 
+
+L’Exécution : Exécution des différents pseudo code à effectuer ainsi que les différentes documentations.
+
+Les tests : Test de l’application afin de déterminer si elle fonctionne permettant ainsi le débogage derrière.
+
+La livraison : Remise en main propre du produit au client validation du produit avec ce dernier.  
+
+3.2 Répartition des tâches :
+
+La répartition des taches s’est faite via un tableau, en voici un extrait du planning du suivit de tache :
+
+3.3 Difficultés rencontrés :
+
+L’équipe a rencontré pas mal de difficultés dont elle a su les surmontées. La plus grosse difficulté était celle de se répartir les tâches correctement. Nous avons ensuite rencontré une difficulté aux niveaux des calculs, où l’équipe n’arrivait pas à se mettre d’accord et sommes resté bloqué pendant une semaine, mais Arthur Clément prit le dessus et finit par mettre toute l’équipe d’accord sur la direction à prendre sur les calculs monde d’accord.
+
