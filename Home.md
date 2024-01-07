@@ -1,4 +1,4 @@
-### ## # 1.0 Présentation :
+### 1.0 Présentation :
 
 1. Concepts :
 Une entreprise nous a commandé une application qui permettrait de calculer le nombre de rouleau à commander suivant le nombre de mur à tapisser afin de l’assister sur ses achats de rouleau.
