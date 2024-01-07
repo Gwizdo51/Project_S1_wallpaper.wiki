@@ -14,8 +14,8 @@ Nous avions plusieurs choix sur notre projet, mais après réflexion nous avons 
 * > Sur le plan de la configuration minimal pouvant faire tourner l’application, nous avons essayé de simplifier au plus possible afin qu’un ordinateur avec les composant suivant puisse l’exécuter : 
 1. Processeur : architecture x32 ou amd32 ou plus
 2. Ram : 4 Gb ou plus
-3.Système d’exploitation : Windows 10 ou plus
-4.Stockage : 1Mo minimum
+3. Système d’exploitation : Windows 10 ou plus
+4. Stockage : 1Mo minimum
 
 2.1 Les choix logiciels :
 
