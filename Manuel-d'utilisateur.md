@@ -1,7 +1,7 @@
 # Bienvenue dans le manuel d'utilisateur.
 **Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
-> Toutes les dimensions des rouleaux de papier peints ainsi que des murs seront à rentrer en cm.
-> Notez également que les rouleaux leur sont attribuées un numéro qui le premier commence par 0 (faites attention au décalage).
+> * Toutes les dimensions des rouleaux de papier peints ainsi que des murs seront à rentrer en cm.
+> * Notez également que les rouleaux leur sont attribuées un numéro qui le premier commence par 0 (faites attention au décalage).
 
 ---
 
