@@ -43,5 +43,8 @@ La répartition des taches s’est faite via un tableau, en voici un extrait du 
 ![Extrait suivi de tache](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/db74ede7-eecd-44db-87a3-a463f0fbd698)
 
 * ### Difficultés rencontrés
-L’équipe a rencontré pas mal de difficultés qu'elle a su les surmontées. La plus grosse difficulté était celle de se répartir les tâches correctement. Nous avons ensuite rencontré une difficulté aux niveaux des calculs, où l’équipe n’arrivait pas à se mettre d’accord et sommes resté bloqué pendant une semaine, mais Arthur Clément prit le dessus et finit par mettre toute l’équipe d’accord sur la direction à prendre sur les calculs.
+L’équipe a rencontré pas mal de difficultés qu'elle a su les surmontées. La plus grosse difficulté était celle de se répartir les tâches correctement. Nous avons ensuite rencontré une difficulté aux niveaux des calculs, où l’équipe n’arrivait pas à se mettre d’accord et sommes resté bloqué pendant une semaine, mais Arthur CLEMENT prit le dessus et finit par mettre toute l’équipe d’accord sur la direction à prendre sur les calculs. Nous avons eu également beaucoup de problème lors de la mise en commun de tout les codes et également sur le débogage.
+
+* ### Réunion réalisées
+Sur le plan des réunions l'équipe en a réalisé 6 au total dont 3 sont pour voir l'initialisation et 2 pour valider la phase de conception. Elles sont toutes répertoriées dans le suivi des tâches avec la date et l'heure de rendez-vous.
 
