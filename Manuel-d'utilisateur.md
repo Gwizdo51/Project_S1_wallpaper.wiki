@@ -67,10 +67,11 @@ Si le mur a des obstacles, le logiciel demandera pour chaque obstacle :
 
 ![schema_osbtacles](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/13f347af-aaab-45e3-b212-c090d52226b7)
 
-## 1. Commencement : 
+# Installation
 
-* ### Ouverture de l'application
-Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [wallpainter.exe], attention, veillez à placer le .exe dans un dossier afin que l'enregistrement des calculs se fassent dans celui-ci.
+# Exécution du programme
+
+Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme en double-cliquant dessus [wallpainter.exe], attention, veillez à placer le .exe dans un dossier afin que l'enregistrement des calculs se fassent dans celui-ci.
 
 ![Logo application](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/f201481c-4d7e-4c1d-a4f2-37f49a10ee42)
 
