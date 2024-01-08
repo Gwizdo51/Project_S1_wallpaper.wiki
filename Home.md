@@ -1,3 +1,3 @@
 ## Redirection : 
 
-### * [Manuel Utilisateur](youtube.com)
+* ### [Manuel Utilisateur](youtube.com)
