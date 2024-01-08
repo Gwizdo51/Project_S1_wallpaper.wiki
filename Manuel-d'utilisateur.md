@@ -17,7 +17,6 @@ Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [
 ---
 
 ## 2. Inventaire Papier peint :
-![schema_mur](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/5e0f7c72-b175-4cf9-9cb8-48e3c1c5d2fd)
 
 * ### Nombre de papier peint
 Ici vous allez rentrer le nombre de type de papier peint différents, cela vous fera donc répéter la procédure autant de fois qu'il y'a de type de papier peint.
