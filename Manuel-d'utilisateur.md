@@ -1,5 +1,5 @@
 # Bienvenue dans le manuel d'utilisateur.
-`Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.`
+**Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
 
 ---
 
