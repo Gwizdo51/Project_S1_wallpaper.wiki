@@ -29,7 +29,7 @@ Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau su
 * ### Exemple :
 Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 
-![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/8ddbbea6-9fa8-4aed-8147-31704ef1989a)
+![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/68c498c8-4c3d-44b7-b705-692d11520c7f)
 
 ---
 
