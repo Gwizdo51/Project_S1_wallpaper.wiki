@@ -1,6 +1,6 @@
 # Bienvenue dans le manuel d'utilisateur.
 **Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
-> Toutes les dimensions des papier peint ainsi que des murs seront à rentrer en cm.
+> Toutes les dimensions des rouleaux de papier peints ainsi que des murs seront à rentrer en cm.
 
 ---
 
@@ -14,6 +14,7 @@ Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [
 ---
 
 ## 2. Inventaire Papier peint :
+
 * ### Nombre de papier peint
 Ici vous allez rentrer le nombre de type de papier peint différents, cela vous fera donc répéter la procédure autant de fois qu'il y'a de type de papier peint.
 
@@ -26,6 +27,17 @@ Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau su
 
 ---
 
-## 3. 
+## 3. Pièces et murs : 
+
+* ### Nombre de pièces à tapisser
+Ici vous allez rentrer le nombre de pièces à tapisser, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pièce.
+
+* ### Nombre de mur à tapisser dans la pièce n*
+Ici vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de mur à tapisser dans cette pièce.
+
+* ### Dimension mur n*
+Ici vous allez rentrer la largeur et la longueur du rouleau de papier peint.
+
+
 
 
