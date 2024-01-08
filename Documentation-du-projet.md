@@ -56,4 +56,4 @@ Sur le plan des réunions l'équipe en a réalisé 5 au total dont 3 sont pour m
 ![Capture d'écran 2024-01-08 121046](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/b7302778-a958-4c96-b6da-0a711505d183)
 
 * ### [Schéma fonctionnel et technique](https://cdn.discordapp.com/attachments/942185060495405076/1193876089026642020/EAOA_Progress_-_wallpaper.png?ex=65ae4ec0&is=659bd9c0&hm=a936a534f0ec1ae1c10586a3eb09389b29e3845d7f368d9b2b2c56fb7d9568d7&)
-(Cliquez pour télécharger)
+> (Cliquez pour télécharger)
