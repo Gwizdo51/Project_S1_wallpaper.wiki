@@ -45,13 +45,15 @@ Pour chaque mur, le logiciel demandera la **largeur** et la **hauteur** maximale
 
 ![schema_murs](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/026b24f4-9de7-4ae0-b5df-2e4f42f1b29e)
 
-
-
 ### Pans coupés
 
 Les pans coupés sont modélisés par des triangles, en haut à gauche et/ou à droite du mur.
 
 Si le mur a des pans coupés, le logiciel demandera la **hauteur** et la **largeur** de chaque pan coupé (gauche et/ou droit).
+
+![schema_pan_gauche](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/5ef0b5a8-0500-4f1c-860f-53604475e29e)
+
+![schema_pan_droit](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/329c10e2-1e3c-41c4-b9ed-4624fa13d463)
 
 ### obstacles
 
@@ -62,6 +64,8 @@ Si le mur a des obstacles, le logiciel demandera pour chaque obstacle :
     - la distance du bord gauche de l'obstacle par rapport au bord gauche du mur (**X**),
     - la distance du bas de l'obstacle par rapport au sol (**Y**),
 - la **hauteur** et la **largeur** du rectangle de l'obstacle.
+
+![schema_osbtacles](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/13f347af-aaab-45e3-b212-c090d52226b7)
 
 ## 1. Commencement : 
 
@@ -145,7 +149,6 @@ Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/1cf51fa5-c914-4851-b873-b57ef0360e23)
 
-
 * ### Enregistrement Résultat
 Vos résultat se sont enregistré à l'endroit où vous avez exécuté l'application. Le fichier porte le nom de la date et l'heure à laquelle vous avez fini d'utiliser le programme. 
 
@@ -155,4 +158,3 @@ Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir dan
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/ceade09a-8ff6-4ae4-87c1-afabce529573)
 
 ![fichier résultat](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/f2aa63b3-aa6d-4adc-a483-9f2f0fb02b34)
-
