@@ -1,7 +1,7 @@
 # Bienvenue dans le manuel d'utilisateur.
 **Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
 > * Toutes les dimensions des rouleaux de papier peints ainsi que des murs seront à rentrer en cm.
-> * Notez également que les rouleaux leur sont attribuées un numéro qui le premier commence par 0 (faites attention au décalage).
+> * Notez également que les rouleaux leur sont attribuées un numéro qui le premier commence par 0 (faites donc attention au décalage).
 
 ---
 
@@ -53,7 +53,14 @@ Ici, si votre pièce possède des obstacles, pressez la touche [O] de votre clav
 Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
 
 > * ### L'obstacle n*
-> Ici, vous aller rentrer la distance par rapport au sol, la distance de l'obstacle par rapport au coin gauche, la hauteur et la largeur de l'obstacle dont il est question. 
+> Ici, vous aller rentrer la distance par rapport au sol, la distance de l'obstacle par rapport au coin gauche, la hauteur et la largeur de l'obstacle dont il est question.
+
+* ### Exemple :
+Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+
+![exemple 2](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/a19c612c-c7eb-4e55-bfd9-eb78caf84fa8)
+
+ 
 
 
 
