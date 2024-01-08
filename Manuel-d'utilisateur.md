@@ -38,9 +38,16 @@ Ici vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous
 * ### Dimension mur n*
 Ici vous allez rentrer la largeur et la longueur du rouleau de papier peint.
 
-* ### Nombre de mur à tapisser dans la pièce n*
-Ici, si votre pièce possède des pans coupés, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans couper sur le mur à tapisser dans cette pièce.
-Au cas contraire ou votre mur ne possède pas de pans coupé passez à l'étape suivante.
+* ### Nombre pans coupés sur le mur à tapisser dans la pièce n*
+Ici, si votre pièce possède des pans coupés, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de pans coupés sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans couper sur le mur à tapisser dans cette pièce.
+Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
+
+* ### Pans coupé à droite ou à gauche
+Si votre pan coupé se situe à gauche il vous faudra donc pressez la touche [G] de votre clavier, au cas contraire, pressez la touche [D] de votre clavier. Il vous faudra maintenant entrer la hauteur et la largeur de votre pan droit / gauche (suivant l'entrée précédente). 
+
+* ### Nombre d'obstacle sur le mur à tapisser dans la pièce n*
+Ici, si votre pièce possède des obstacles, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans couper sur le mur à tapisser dans cette pièce.
+Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
 
 
 
