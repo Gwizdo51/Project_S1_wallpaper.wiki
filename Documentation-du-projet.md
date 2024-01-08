@@ -56,8 +56,6 @@ Sur le plan des réunions l'équipe en a réalisé 5 au total dont 3 sont pour m
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/f1a18392-a55d-4255-8cb6-fa06278aa924)
 
 
-* ### [Schéma fonctionnel et technique](https://cdn.discordapp.com/attachments/942185060495405076/1193876089026642020/EAOA_Progress_-_wallpaper.png?ex=65ae4ec0&is=659bd9c0&hm=a936a534f0ec1ae1c10586a3eb09389b29e3845d7f368d9b2b2c56fb7d9568d7&)
-> (Cliquez pour télécharger)
+* ### [Schéma fonctionnel et technique](https://www.figma.com/file/nWVTvep6kBcAoJ4zAPTHLe/EAOA-Progress---wallpaper?type=whiteboard)
 
-* ### [Maquette Fonctionnelle](https://github.com/Gwizdo51/Project_S1_wallpaper/files/13864598/Maquette.Fonctionnel.pdf)
-> (Cliquez pour télécharger)
+* ### [Maquette Fonctionnelle](https://www.figma.com/file/NdKjKlWCqIoEHWNnYzVEPD/Untitled?type=design&node-id=0%3A1&mode=design&t=mBenYdJOwjBEDsYf-1)
