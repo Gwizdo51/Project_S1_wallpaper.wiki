@@ -60,7 +60,19 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 
 ![exemple 2](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/a19c612c-c7eb-4e55-bfd9-eb78caf84fa8)
 
- 
+---
+
+### 3. Conditionnement Colle : 
+
+* ### Non conditionnée
+Si la colle n'est pas conditionnée pressez la touche [N] de votre clavier, vous aurez donc plus rien à entrer dans cette partie.
+
+* ### Conditionnée
+Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez donc a entrer la valeur d'un des pots de colle en litre.
+
+* ### Exemple : 
+Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/c78aba37-80c5-46c8-90ed-b76477919626)
 
 
 
