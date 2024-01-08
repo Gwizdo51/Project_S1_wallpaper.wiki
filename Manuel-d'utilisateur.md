@@ -1,6 +1,6 @@
 # Bienvenue dans le manuel d'utilisateur.
 **Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
-> Toutes les dimensions du papier peint seront à rentrer en cm.
+> Toutes les dimensions des papier peint ainsi que des murs seront à rentrer en cm.
 
 ---
 
