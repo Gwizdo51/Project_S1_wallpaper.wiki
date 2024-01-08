@@ -64,16 +64,35 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 
 ### 3. Conditionnement Colle : 
 
-* ### Non conditionnée
+* ### Si non conditionnée
 Si la colle n'est pas conditionnée pressez la touche [N] de votre clavier, vous aurez donc plus rien à entrer dans cette partie.
 
-* ### Conditionnée
+* ### Si conditionnée
 Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez donc a entrer la valeur d'un des pots de colle en litre.
 
 * ### Exemple : 
 Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/c78aba37-80c5-46c8-90ed-b76477919626)
 
+---
 
+### 3. Résultat :
 
+* ### Affichage Résultat
+Et voila vous avez terminé d'utiliser l'application, tout vos calcul se sont correctement passés.
+
+* ### Exemple pour l'affichage du résultat sur l'application : 
+Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+
+![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/73d2af1a-85eb-42f3-b794-bc3e2258d360)
+
+* ### Enregistrement Résultat
+Vos résultat se sont enregistré à l'endroit où vous avez exécuté l'application. Le fichier porte le nom de la date et l'heure à laquelle vous avez fini d'utiliser le programme. 
+
+* ### Exemple pour l'affichage de l'enregistrement du résultat : 
+Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir dans l'enregistrement du résultat.
+
+![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/ceade09a-8ff6-4ae4-87c1-afabce529573)
+
+![fichier résultat](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/f2aa63b3-aa6d-4adc-a483-9f2f0fb02b34)
 
