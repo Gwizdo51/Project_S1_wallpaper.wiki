@@ -62,7 +62,7 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 
 ---
 
-### 4. Conditionnement Colle : 
+## 4. Conditionnement Colle : 
 
 * ### Si non conditionnée
 Si la colle n'est pas conditionnée pressez la touche [N] de votre clavier, vous aurez donc plus rien à entrer dans cette partie.
@@ -76,7 +76,7 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 
 ---
 
-### 5. Résultat :
+## 5. Résultat :
 
 * ### Affichage Résultat
 Et voila vous avez terminé d'utiliser l'application, tout vos calcul se sont correctement passés.
