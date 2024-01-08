@@ -45,6 +45,8 @@ Pour chaque mur, le logiciel demandera la **largeur** et la **hauteur** maximale
 
 ![schema_murs](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/026b24f4-9de7-4ae0-b5df-2e4f42f1b29e)
 
+---
+
 ### Pans coupés
 
 Les pans coupés sont modélisés par des triangles, en haut à gauche et/ou à droite du mur.
@@ -54,6 +56,8 @@ Si le mur a des pans coupés, le logiciel demandera la **hauteur** et la **large
 ![schema_pan_gauche](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/5ef0b5a8-0500-4f1c-860f-53604475e29e)
 
 ![schema_pan_droit](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/329c10e2-1e3c-41c4-b9ed-4624fa13d463)
+
+---
 
 ### obstacles
 
@@ -66,6 +70,8 @@ Si le mur a des obstacles, le logiciel demandera pour chaque obstacle :
 - la **hauteur** et la **largeur** du rectangle de l'obstacle.
 
 ![schema_osbtacles](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/13f347af-aaab-45e3-b212-c090d52226b7)
+
+---
 
 # Installation
 
