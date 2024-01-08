@@ -48,3 +48,4 @@ L’équipe a rencontré pas mal de difficultés qu'elle a su les surmontées. L
 * ### Réunion réalisées
 Sur le plan des réunions l'équipe en a réalisé 6 au total dont 3 sont pour voir l'initialisation et 2 pour valider la phase de conception. Elles sont toutes répertoriées dans le suivi des tâches avec la date et l'heure de rendez-vous.
 
+![Capture d'écran 2024-01-08 121046](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/b7302778-a958-4c96-b6da-0a711505d183)
