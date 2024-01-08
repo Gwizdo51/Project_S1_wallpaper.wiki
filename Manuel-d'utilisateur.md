@@ -25,6 +25,11 @@ Ici vous allez rentrer la largeur et la longueur du rouleau de papier peint.
 Si votre rouleau possède des motif, il vous faudra presser alors la touche [O] de votre clavier et ainsi y rentrer la dimension du motif.
 Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau suivant ou alors à l'étape suivante.
 
+* ### Exemple :
+Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+
+![Capture exemple](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/05ca8163-6eb6-4663-8ed4-1410eaa46fa2)
+
 ---
 
 ## 3. Pièces et murs : 
