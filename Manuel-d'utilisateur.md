@@ -27,7 +27,7 @@ Si votre rouleau possède des motif, il vous faudra presser alors la touche [O] 
 Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau suivant ou alors à l'étape suivante.
 
 * ### Exemple :
-Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/68c498c8-4c3d-44b7-b705-692d11520c7f)
 
@@ -56,7 +56,7 @@ Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [
 > Ici, vous aller rentrer la distance par rapport au sol, la distance de l'obstacle par rapport au coin gauche, la hauteur et la largeur de l'obstacle dont il est question.
 
 * ### Exemple :
-Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 
 ![exemple 2](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/a19c612c-c7eb-4e55-bfd9-eb78caf84fa8)
 
@@ -71,7 +71,7 @@ Si la colle n'est pas conditionnée pressez la touche [N] de votre clavier, vous
 Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez donc a entrer la valeur d'un des pots de colle en litre.
 
 * ### Exemple : 
-Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/c78aba37-80c5-46c8-90ed-b76477919626)
 
 ---
@@ -82,7 +82,7 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 Et voila vous avez terminé d'utiliser l'application, tout vos calcul se sont correctement passés.
 
 * ### Exemple pour l'affichage du résultat sur l'application : 
-Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/73d2af1a-85eb-42f3-b794-bc3e2258d360)
 
@@ -90,7 +90,7 @@ Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir.
 Vos résultat se sont enregistré à l'endroit où vous avez exécuté l'application. Le fichier porte le nom de la date et l'heure à laquelle vous avez fini d'utiliser le programme. 
 
 * ### Exemple pour l'affichage de l'enregistrement du résultat : 
-Voici un exemple avec des valeur aléatoire de ce que vous devriez obtenir dans l'enregistrement du résultat.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir dans l'enregistrement du résultat.
 
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/ceade09a-8ff6-4ae4-87c1-afabce529573)
 
