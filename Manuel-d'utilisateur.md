@@ -1,11 +1,67 @@
-# Bienvenue dans le manuel d'utilisateur.
-**Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
-> * Toutes les dimensions des rouleaux de papier peints ainsi que des murs seront à rentrer en m
-> * Notez également que les numéros attribués aux rouleaux commencent par 0.
+# WallPainter - Manuel utilisateur
 
----
+**WallPainter** est un logiciel en ligne de commande permettant de calculer les matières premières à commander pour un projet de pause de papier peint.
 
-![schema_mur](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/5e0f7c72-b175-4cf9-9cb8-48e3c1c5d2fd)
+Il prend en compte :
+- l'utilisation d'un nombre arbitraire de différents **types de papier peints**, avec ou sans motifs ;
+- la présence d'**obstacles** (portes, fenêtres, etc) sur les murs ;
+- les murs à **pans coupés** ;
+- un éventuel **conditionnement** de la colle en **pots** ;
+- l'**alignement** des motifs d'un murs à l'autre, lorsqu'ils sont adjacents ;
+- la réutilisation des **chutes** ;
+- l'**affichage** et l'**enregistrement** du résultat dans un fichier.
+
+Lors de l'exécution, le programme demande à l'utilisateur d'entrer :
+1. les dimensions des différents types de papier peints,
+2. les dimensions des différents murs à tapisser et les positions et dimensions de leurs éventuels obstacles,
+3. et le volume de conditionnement de la colle,
+
+Et affiche comme résultat :
+1. la quantité de rouleaux à commander par type de papier peint,
+2. et le volume de colle nécessaire et éventuellement le nombre de pots de colle.
+
+# Données à préparer
+
+Cette section décrit les dimensions que le programme attend pour chaque donnée nécessaire.
+
+Les unités utilisées sont :
+- le **mètre** pour la distance,
+- le **litre** pour le volume.
+
+## Dimension relatives aux papier peints
+
+Pour chaque type de papier peint nécessaire, le logiciel demandera :
+- la **largeur** du rouleau,
+- la **longueur** du rouleau déroulé,
+- la **longueur du motif** lorsqu'il y a lieu.
+
+## Dimension relatives aux murs
+
+### Murs
+
+Les murs sont modélisés par des rectangles.
+
+Pour chaque mur, le logiciel demandera la **largeur** et la **hauteur** maximale du mur.
+
+![schema_murs](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/026b24f4-9de7-4ae0-b5df-2e4f42f1b29e)
+
+
+
+### Pans coupés
+
+Les pans coupés sont modélisés par des triangles, en haut à gauche et/ou à droite du mur.
+
+Si le mur a des pans coupés, le logiciel demandera la **hauteur** et la **largeur** de chaque pan coupé (gauche et/ou droit).
+
+### obstacles
+
+Les obstacles sont modélisés par des rectangles, de position et hauteur arbitraires.
+
+Si le mur a des obstacles, le logiciel demandera pour chaque obstacle :
+- la distance de son "**origine**" (le coin en bas à gauche du rectangle de l'obstacle) par rapport à l'"**origine**" du mur (le coin en bas à gauche du rectangle du mur), i.e. :
+    - la distance du bord gauche de l'obstacle par rapport au bord gauche du mur (**X**),
+    - la distance du bas de l'obstacle par rapport au sol (**Y**),
+- la **hauteur** et la **largeur** du rectangle de l'obstacle.
 
 ## 1. Commencement : 
 
