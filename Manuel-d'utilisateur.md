@@ -1,9 +1,10 @@
 # Bienvenue dans le manuel d'utilisateur.
 **Afin que votre expérience soit simplifié et compréhensible jusqu'au bout nous vous invitons à lire attentivement le manuel.**
+> Toutes les dimensions du papier peint seront à rentrer en cm.
 
 ---
 
-## 1. Ouverture : 
+## 1. Commencement : 
 
 * ### Ouverture de l'application
 Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [wallpainter.exe], attention, veillez à placer le .exe dans un dossier afin que l'enregistrement des calculs se fassent dans celui-ci.
@@ -13,6 +14,6 @@ Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [
 ---
 
 ## 2. Inventaire Papier peint :
-#
+* ### 
 
 
