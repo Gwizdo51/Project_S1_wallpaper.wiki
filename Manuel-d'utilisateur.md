@@ -14,6 +14,18 @@ Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme [
 ---
 
 ## 2. Inventaire Papier peint :
-* ### 
+* ### Nombre de papier peint
+Ici vous allez rentrer le nombre de type de papier peint différents, cela vous fera donc répéter la procédure autant de fois qu'il y'a de type de papier peint.
+
+* ### Dimension rouleaux papier peints
+Ici vous allez rentrer la largeur et la hauteur du papier peint.
+
+* ### Motif
+Si votre rouleau possède des motif, il vous faudra presser alors la touche [O] de votre clavier et ainsi y rentrer la dimension du motif.
+Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau suivant ou alors à l'étape suivante.
+
+---
+
+## 3. 
 
 
