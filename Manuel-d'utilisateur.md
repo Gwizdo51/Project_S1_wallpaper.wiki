@@ -81,9 +81,12 @@ Si la colle est conditionnée en pots, l'utilisateur peut entrer le volume de co
 
 # Installation
 
+- Télécharger la dernière version du programme (cf. [Releases](https://github.com/Gwizdo51/Project_S1_wallpaper/releases))
+- Placer le programme dans le dossier de votre choix (les fichiers résultats seront enregistrés dans ce dossier)
+
 # Exécution du programme
 
-Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme en double-cliquant dessus [wallpainter.exe], attention, veillez à placer le .exe dans un dossier afin que l'enregistrement des calculs se fassent dans celui-ci.
+Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme en double-cliquant dessus [wallpainter.exe].
 
 ![Logo application](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/f201481c-4d7e-4c1d-a4f2-37f49a10ee42)
 
