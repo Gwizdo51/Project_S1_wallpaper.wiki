@@ -59,7 +59,7 @@ Si le mur a des pans coupés, le logiciel demandera la **hauteur** et la **large
 
 ---
 
-### obstacles
+### Obstacles
 
 Les obstacles sont modélisés par des rectangles, de position et hauteur arbitraires.
 
@@ -70,6 +70,12 @@ Si le mur a des obstacles, le logiciel demandera pour chaque obstacle :
 - la **hauteur** et la **largeur** du rectangle de l'obstacle.
 
 ![schema_osbtacles](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/77467782/13f347af-aaab-45e3-b212-c090d52226b7)
+
+---
+
+### Colle
+
+Si la colle est conditionnée en pots, l'utilisateur peut entrer le volume de colle par pot.
 
 ---
 
@@ -141,8 +147,8 @@ Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez
 
 * ### Exemple : 
 Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
-![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/a3d2a09c-4902-4144-b1bc-76130590f516)
 
+![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/a3d2a09c-4902-4144-b1bc-76130590f516)
 
 ---
 
