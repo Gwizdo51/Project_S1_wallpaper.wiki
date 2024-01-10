@@ -117,7 +117,7 @@ Voici un exemple avec des valeurs aléatoire de ce que vous devriez obtenir.
 Ici vous allez rentrer le nombre de pièces à tapisser, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pièce.
 
 * ### Nombre de mur à tapisser dans la pièce n*
-Ici vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de mur à tapisser dans cette pièce. Rentrez ensuite la largeur et la longueur de ce dernier.
+Ici vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de mur à tapisser dans cette pièce. Pour pouvoir aligner les motifs d'un mur adjacent à l'autre, les murs d'une même pièce doivent être entrés dans le sens des aiguilles d'une montre. Rentrez ensuite la largeur et la longueur de ce dernier.
 
 * ### Nombre pans coupés sur le mur à tapisser dans la pièce n*
 Ici, si votre pièce possède des pans coupés, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de pans coupés sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans couper sur le mur à tapisser dans cette pièce.
