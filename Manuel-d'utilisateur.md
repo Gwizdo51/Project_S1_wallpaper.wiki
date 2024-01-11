@@ -94,18 +94,18 @@ Pour ouvrir l'application, il vous suffira simplement d'exécuter le programme e
 
 ## 2. Inventaire Papier peint :
 
-* ### Nombre de papier peint
-Ici vous allez rentrer le nombre de type de papier peint différents, cela vous fera donc répéter la procédure autant de fois qu'il y'a de type de papier peint.
+* ### Nombre de papiers peints
+Ici vous allez rentrer le nombre de types de papier peint différents, cela vous fera donc répéter la procédure autant de fois qu'il y'a de types de papier peint.
 
-* ### Dimension rouleaux papier peints
+* ### Dimension rouleaux papiers peints
 Ici vous allez rentrer la largeur et la longueur du rouleau de papier peint.
 
 * ### Motif
-Si votre rouleau possède des motif, il vous faudra presser alors la touche [O] de votre clavier et ainsi y rentrer la dimension du motif.
+Si votre rouleau possède des motifs, il vous faudra presser alors la touche [O] de votre clavier et ainsi y rentrer la dimension du motif.
 Au cas contraire, pressez la touche [N] de votre clavier et passer au rouleau suivant ou alors à l'étape suivante.
 
 * ### Exemple :
-Voici un exemple avec des valeurs aléatoire de ce que vous devriez obtenir.
+Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/68c498c8-4c3d-44b7-b705-692d11520c7f)
 
@@ -114,24 +114,24 @@ Voici un exemple avec des valeurs aléatoire de ce que vous devriez obtenir.
 ## 3. Pièces et murs : 
 
 * ### Nombre de pièces à tapisser
-Ici vous allez rentrer le nombre de pièces à tapisser, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pièce.
+Ici vous allez rentrer le nombre de pièces à tapisser, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pièces.
 
-* ### Nombre de mur à tapisser dans la pièce n*
+* ### Nombre de murs à tapisser dans la pièce n*
 Ici vous allez rentrer le nombre de mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de mur à tapisser dans cette pièce. Pour pouvoir aligner les motifs d'un mur adjacent à l'autre, les murs d'une même pièce doivent être entrés dans le sens des aiguilles d'une montre. Rentrez ensuite la largeur et la longueur de ce dernier.
 
 * ### Nombre pans coupés sur le mur à tapisser dans la pièce n*
-Ici, si votre pièce possède des pans coupés, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de pans coupés sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans couper sur le mur à tapisser dans cette pièce.
-Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
+Ici, si votre pièce possède des pans coupés, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre de pans coupés sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a de pans coupés sur le mur à tapisser dans cette pièce.
+Au cas contraire où votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
 
-> * ### Pans coupé n*
-> Si votre pan coupé se situe à gauche il vous faudra donc pressez la touche [G] de votre clavier, au cas contraire, pressez la touche [D] de votre clavier. Il vous faudra maintenant entrer la hauteur et la largeur de votre pan droit / gauche (suivant l'entrée précédente). 
+> * ### Pans coupés n*
+> Si votre pan coupé se situe à gauche il vous faudra donc presser la touche [G] de votre clavier, au cas contraire, pressez la touche [D] de votre clavier. Il vous faudra maintenant entrer la hauteur et la largeur de votre pan droit / gauche (suivant l'entrée précédente). 
 
-* ### Nombre d'obstacle sur le mur à tapisser dans la pièce n*
-Ici, si votre pièce possède des obstacles, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre d'obstacle sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a d'obstacle sur le mur à tapisser dans cette pièce.
-Au cas contraire ou votre mur ne possède pas de pans coupé pressez la touche [N] et passez à l'étape suivante.
+* ### Nombre d'obstacles sur le mur à tapisser dans la pièce n*
+Ici, si votre pièce possède des obstacles, pressez la touche [O] de votre clavier, une fois la touche pressée, vous allez rentrer le nombre d'obstacles sur le mur à tapisser dans la pièce où vous vous trouvez, cela vous fera donc répéter la procédure autant de fois qu'il y'a d'obstacles sur le mur à tapisser dans cette pièce.
+Au cas contraire où votre mur ne possède pas de pan coupé pressez la touche [N] et passez à l'étape suivante.
 
 > * ### L'obstacle n*
-> Ici, vous aller rentrer la distance par rapport au sol, la distance de l'obstacle par rapport au coin gauche, la hauteur et la largeur de l'obstacle dont il est question.
+> Ici, vous allez rentrer la distance par rapport au sol, la distance de l'obstacle par rapport au coin gauche, la hauteur et la largeur de l'obstacle dont il est question.
 
 * ### Exemple :
 Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
@@ -146,7 +146,7 @@ Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 Si la colle n'est pas conditionnée pressez la touche [N] de votre clavier, vous aurez donc plus rien à entrer dans cette partie.
 
 * ### Si conditionnée
-Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez donc a entrer la valeur d'un des pots de colle en litre.
+Si la colle est conditionnée pressez la touche [O] de votre clavier, vous aurez donc à entrer la valeur d'un des pots de colle en litre
 
 * ### Exemple : 
 Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
@@ -158,7 +158,7 @@ Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 ## 5. Résultat :
 
 * ### Affichage Résultat
-Et voila vous avez terminé d'utiliser l'application, tout vos calcul se sont correctement passés.
+Et voilà, vous avez terminé d'utiliser l'application, tous vos calculs se sont correctement passés.
 
 * ### Exemple pour l'affichage du résultat sur l'application : 
 Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
@@ -166,7 +166,7 @@ Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir.
 ![image](https://github.com/Gwizdo51/Project_S1_wallpaper/assets/136324720/1cf51fa5-c914-4851-b873-b57ef0360e23)
 
 * ### Enregistrement Résultat
-Vos résultat se sont enregistré à l'endroit où vous avez exécuté l'application. Le fichier porte le nom de la date et l'heure à laquelle vous avez fini d'utiliser le programme. 
+Vos résultats se sont enregistrés à l'endroit où vous avez exécuté l'application. Le fichier porte le nom de la date et l'heure à laquelle vous avez fini d'utiliser le programme. 
 
 * ### Exemple pour l'affichage de l'enregistrement du résultat : 
 Voici un exemple avec des valeurs aléatoires de ce que vous devriez obtenir dans l'enregistrement du résultat.
