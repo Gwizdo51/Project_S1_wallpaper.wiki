@@ -12,7 +12,7 @@ Il prend en compte :
 - l'**affichage** et l'**enregistrement** du résultat dans un fichier.
 
 Lors de l'exécution, le programme demande à l'utilisateur d'entrer :
-1. les dimensions des différents types de papier peints,
+1. les dimensions des différents types de papiers peints,
 2. les dimensions des différents murs à tapisser et les positions et dimensions de leurs éventuels obstacles,
 3. et le volume de conditionnement de la colle,
 
