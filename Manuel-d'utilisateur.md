@@ -6,8 +6,8 @@ Il prend en compte :
 - l'utilisation d'un nombre arbitraire de différents **types de papiers peints**, avec ou sans motifs ;
 - la présence d'**obstacles** (portes, fenêtres, etc) sur les murs ;
 - les murs à **pans coupés** ;
-- un éventuel **conditionnement** de la colle en **pots** ;
-- l'**alignement** des motifs d'un murs à l'autre, lorsqu'ils sont adjacents ;
+- un éventuel **conditionnement** de la colle en **pot** ;
+- l'**alignement** des motifs d'un mur à l'autre, lorsqu'ils sont adjacents ;
 - la réutilisation des **chutes** ;
 - l'**affichage** et l'**enregistrement** du résultat dans un fichier.
 
