@@ -28,12 +28,12 @@ Les unités utilisées sont :
 - le **mètre** pour la distance,
 - le **litre** pour le volume.
 
-## Dimension relatives aux papier peints
+## Dimension relatives aux papiers peints
 
 Pour chaque type de papier peint nécessaire, le logiciel demandera :
 - la **largeur** du rouleau,
 - la **longueur** du rouleau déroulé,
-- la **longueur du motif** lorsqu'il y a lieu.
+- la **longueur du motif**, lorsqu'il y a lieu.
 
 ## Dimension relatives aux murs
 
