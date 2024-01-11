@@ -16,7 +16,7 @@ Lors de l'exécution, le programme demande à l'utilisateur d'entrer :
 2. les dimensions des différents murs à tapisser et les positions et dimensions de leurs éventuels obstacles,
 3. et le volume de conditionnement de la colle,
 
-Et affiche comme résultat :
+A la fin, le programme affiche comme résultats :
 1. la quantité de rouleaux à commander par type de papier peint,
 2. le volume de colle nécessaire et éventuellement le nombre de pots de colle.
 
