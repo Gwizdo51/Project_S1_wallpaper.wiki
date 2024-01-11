@@ -18,7 +18,7 @@ Lors de l'exécution, le programme demande à l'utilisateur d'entrer :
 
 Et affiche comme résultat :
 1. la quantité de rouleaux à commander par type de papier peint,
-2. et le volume de colle nécessaire et éventuellement le nombre de pots de colle.
+2. le volume de colle nécessaire et éventuellement le nombre de pots de colle.
 
 # Données à préparer
 
