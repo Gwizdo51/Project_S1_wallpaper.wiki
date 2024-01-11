@@ -22,7 +22,7 @@ A la fin, le programme affiche comme résultats :
 
 # Données à préparer
 
-Cette section décrit les dimensions que le programme attend pour chaque donnée nécessaire.
+Cette section définit les informations à préparer en amont pour pouvoir utiliser le programme.
 
 Les unités utilisées sont :
 - le **mètre** pour la distance,
