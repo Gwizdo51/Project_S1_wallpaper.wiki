@@ -1,6 +1,6 @@
 # WallPainter - Manuel utilisateur
 
-**WallPainter** est un logiciel en ligne de commande permettant de calculer les matières premières à commander pour un projet de pause de papier peint.
+**WallPainter** est un logiciel en ligne de commande permettant de calculer les matières premières à commander pour un projet de pose de papier peint.
 
 Il prend en compte :
 - l'utilisation d'un nombre arbitraire de différents **types de papier peints**, avec ou sans motifs ;
